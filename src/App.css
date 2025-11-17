@@ -1,0 +1,155 @@
+/* ======= App Styling =====*/
+
+body {
+  background-color: #f5f6fa;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Main container*/
+.container {
+  text-align: center;
+  margin-top: 50px;
+}
+
+/* header*/
+.title {
+  font-size: 2rem;
+  color: #333;
+}
+
+/* Input Section */
+.input-section {
+  margin-top: 20p;
+}
+
+.filter-section {
+  margin-top: 20px;
+}
+
+.filter-button {
+  background-color: #28a745;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.filter-button:hover {
+  background: #218838;
+}
+.task-input:focus {
+  border-color: #007bff;
+}
+
+.task-input {
+  padding: 10px;
+  width: 250px;
+  border: 1px solid #CCC;
+  border-radius: 5px;
+  outline: none;
+}
+
+.add-button {
+  padding: 10px 15px;
+  margin-left: 10px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight:  bold;
+}
+
+.add-button:hover {
+  background-color: #0056b3;
+}
+
+/* Task List */
+.empty-text {
+  color: #888;
+  font-style: italic;
+}
+
+.task-list {
+  margin-top: 30px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+.task-item {
+  background-color: #fff;
+  border: 1px solid #ddd;
+  width: 300px;
+  margin: 10px auto;
+  padding: 10px;
+  border-radius: 5px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px rgba(0, 0, 0, 0.1);
+}
+
+
+/* When a task is completed */
+.task-item.completed {
+  background-color: #e9fce9;
+}
+
+.task-item.completed .task-text {
+  text-decoration: line-through;
+  color: green;
+  font-weight: bold;
+}
+
+.buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.edit-button {
+  border: none;
+  padding: 6px 10px;
+  background-color: orange;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.edit-button:hover {
+  background-color: darkgreen;
+} 
+
+.delete-button {
+  background-color: red;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.delete-button:hover {
+  background-color: darkred;
+} 
+
+/*mobile layout*/
+@media (max-width: 680px) {
+  .input-section {
+    flex-direction: column;
+    padding: 10px;
+  }
+
+  .task-input {
+    width: 200px;
+  }
+}
+
+
+ 
